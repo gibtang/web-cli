@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "web-cli-backend",
+  "main": "src/index.ts",
+  "assets":{"directory":"./public","binding":"ASSETS","run_worker_first":["/api/*","/v1/*"]},
+  "compatibility_date": "2026-12-27",
+  "compatibility_flags": ["nodejs_compat"],
+  "containers": [{"class_name":"RunnerContainer","scheduling_policy":"durable_object","images":{"base":{"dockerfile":"./Dockerfile"}}}],
+  "durable_objects":{"bindings":[{"name":"APP_STORE","class_name":"AppStore"},{"name":"RUNNER","class_name":"RunnerContainer"}]},
+  "exports":{"AppStore":{"type":"durable-object","storage":"sqlite"},"RunnerContainer":{"type":"durable-object","storage":"sqlite"}},
+  "vars":{"SESSION_TTL_SECONDS":"2592000"}
+}
