@@ -1,6 +1,15 @@
 # Web CLI
 
 Turn a Python command-line script into a versioned, authenticated HTTP API. The dashboard runs on Cloudflare Workers; script execution uses Cloudflare Containers.
+## Screenshots
+
+The screenshots show the first-run owner setup page. The dashboard appears after the owner account is created.
+
+### Desktop
+![Web CLI owner setup on desktop](docs/images/owner-setup-desktop.png)
+
+### Mobile
+![Web CLI owner setup on mobile](docs/images/owner-setup-mobile.png)
 
 ## What it does
 
